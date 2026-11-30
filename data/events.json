@@ -2,48 +2,6 @@
   "events": [
     {
       "organizers": [
-        "bentaouza"
-      ],
-      "funding_available": false,
-      "start_time": "09:00",
-      "start_date": "2026-11-27",
-      "reservation_type": "lien",
-      "price_amount": "35 €",
-      "price_type": "amount",
-      "end_time": "12:30",
-      "end_date": "2026-11-27",
-      "organized_by": "intervenante",
-      "title": "Accompagner au-delà du symptôme avec le transgénérationnel",
-      "link": "https://calendly.com/kbformationscontact/atelier-accompagner-au-dela-du-symptome?month=2026-11&date=2026-11-27",
-      "categories": [
-        "atelier",
-        "developpement-personnel",
-        "transgénérationnel"
-      ],
-      "description": "Pour les professionnels de la relation d’aide\nAccompagner au-delà du symptôme : quand le transgénérationnel apporte une nouvelle lecture à des problématiques rencontrées en accompagnement"
-    },
-    {
-      "organizers": [
-        "aillaud"
-      ],
-      "funding_available": false,
-      "start_time": "09:00",
-      "start_date": "2026-11-28",
-      "reservation_type": "lien",
-      "price_type": "free",
-      "end_time": "18:00",
-      "end_date": "2026-11-29",
-      "organized_by": "intervenante",
-      "title": "Shooting Photo de Noël en Famille",
-      "link": "https://calendly.com/aiostudiophoto/noel-en-famille-seance-photo-decouverte-ollioules-novembre",
-      "categories": [
-        "shooting-photo",
-        "famille"
-      ],
-      "description": "Shooting photo découverte de Noël en famille avec Anastasia, sans obligation d’achat, pour immortaliser de précieux moments de complicité, capturer la magie des fêtes et créer de merveilleux souvenirs à partager et à conserver au fil des années ! 🎄📸"
-    },
-    {
-      "organizers": [
         "levec"
       ],
       "funding_available": false,
@@ -91,13 +49,14 @@
       "funding_available": false,
       "start_time": "14:00",
       "start_date": "2026-12-09",
-      "reservation_type": "a_venir",
+      "reservation_type": "lien",
       "price_amount": "12 €",
       "price_type": "amount",
       "end_time": "15:30",
       "end_date": "2026-12-09",
       "organized_by": "intervenante",
-      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" ",
+      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 4-10 ans",
+      "link": "https://calendly.com/luminame83/atelier-enfant-mon-petit-chalet-de-noel-personnalise?month=2026-12",
       "categories": [
         "atelier",
         "famille"
@@ -153,13 +112,14 @@
       "funding_available": false,
       "start_time": "14:00",
       "start_date": "2026-12-16",
-      "reservation_type": "a_venir",
-      "price_amount": "12 €",
+      "reservation_type": "lien",
+      "price_amount": "13 €",
       "price_type": "amount",
-      "end_time": "15:30",
+      "end_time": "16:00",
       "end_date": "2026-12-16",
       "organized_by": "intervenante",
-      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" ",
+      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 8-14 ans",
+      "link": "https://calendly.com/luminame83/atelier-creatif-ma-suspension-de-noel-personnalisee?month=2026-12",
       "categories": [
         "atelier",
         "famille"
