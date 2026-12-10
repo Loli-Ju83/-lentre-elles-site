@@ -1,27 +1,6 @@
 {
   "events": [
     {
-      "organizers": [
-        "albert"
-      ],
-      "funding_available": false,
-      "start_time": "14:00",
-      "start_date": "2026-12-16",
-      "reservation_type": "lien",
-      "price_amount": "12 €",
-      "price_type": "amount",
-      "end_time": "15:30",
-      "end_date": "2026-12-16",
-      "organized_by": "intervenante",
-      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 4-12 ans",
-      "link": "https://calendly.com/luminame83/atelier-enfant-mon-petit-chalet-de-noel-personnalise?month=2026-12",
-      "categories": [
-        "atelier",
-        "famille"
-      ],
-      "description": "Et si cette année, votre enfant créait lui-même sa décoration de Noël ?"
-    },
-    {
       "funding_available": false,
       "start_time": "10:00",
       "start_date": "2026-12-12",
@@ -71,13 +50,13 @@
       "start_time": "14:00",
       "start_date": "2026-12-16",
       "reservation_type": "lien",
-      "price_amount": "13 €",
+      "price_amount": "12 €",
       "price_type": "amount",
-      "end_time": "16:00",
+      "end_time": "15:30",
       "end_date": "2026-12-16",
       "organized_by": "intervenante",
-      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 8-14 ans",
-      "link": "https://calendly.com/luminame83/atelier-creatif-ma-suspension-de-noel-personnalisee?month=2026-12",
+      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 4-12 ans",
+      "link": "https://calendly.com/luminame83/atelier-creatif-mon-chalet-de-noel-personnali-clone",
       "categories": [
         "atelier",
         "famille"
