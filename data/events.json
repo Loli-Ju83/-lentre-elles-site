@@ -2,60 +2,18 @@
   "events": [
     {
       "organizers": [
-        "levec"
-      ],
-      "funding_available": false,
-      "start_time": "9:00",
-      "start_date": "2026-12-03",
-      "reservation_type": "lien",
-      "price_type": "free",
-      "end_time": "11:30",
-      "end_date": "2026-12-03",
-      "organized_by": "entre_elles",
-      "title": "Atelier :  Tu fais du chiffre… mais est-ce que tu gagnes vraiment de l’argent ?",
-      "link": "https://calendly.com/lentre-elles/rentabilite",
-      "categories": [
-        "gestion-dentreprise",
-        "comptabilité",
-        "administratif"
-      ],
-      "description": "Tu encaisses du chiffre d’affaires, tu paies tes cotisations, tu investis dans ton activité… Mais sais-tu réellement combien ton entreprise te rapporte ?\n\nMicro-entreprise, rentabilité et fiscalité : es-tu sûre d’avoir fait les bons choix ?\nEt si ton statut juridique ou ton régime fiscal actuel n’était pas le plus adapté à ta situation ?"
-    },
-    {
-      "organizers": [
-        "laura"
-      ],
-      "funding_available": false,
-      "start_time": "18:30",
-      "start_date": "2026-12-08",
-      "reservation_type": "lien",
-      "price_type": "free",
-      "end_time": "21:00",
-      "end_date": "2026-12-08",
-      "organized_by": "intervenante",
-      "title": "Conférence : Fatiguée d'être celle qui porte tout ?",
-      "link": "https://calendly.com/laurajoly/fatigueedetoutporter?month=2026-12",
-      "categories": [
-        "conférence",
-        "developpement-personnel",
-        "cercle-de-femmes"
-      ],
-      "description": "Et si tu pouvais enfin te libérer de ce qui ne t'appartient pas ?\nTu es toujours celle qui tient bon ? Celle qui gère, qui rassure, qui prend soin des autres… même quand, à l'intérieur, tu es épuisée ?"
-    },
-    {
-      "organizers": [
         "albert"
       ],
       "funding_available": false,
       "start_time": "14:00",
-      "start_date": "2026-12-09",
+      "start_date": "2026-12-16",
       "reservation_type": "lien",
       "price_amount": "12 €",
       "price_type": "amount",
       "end_time": "15:30",
-      "end_date": "2026-12-09",
+      "end_date": "2026-12-16",
       "organized_by": "intervenante",
-      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 4-10 ans",
+      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 4-12 ans",
       "link": "https://calendly.com/luminame83/atelier-enfant-mon-petit-chalet-de-noel-personnalise?month=2026-12",
       "categories": [
         "atelier",
