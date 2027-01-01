@@ -2,23 +2,23 @@
   "events": [
     {
       "funding_available": false,
-      "start_time": "10:00",
-      "start_date": "2026-12-12",
+      "start_time": "14:00",
+      "start_date": "2027-01-09",
       "reservation_type": "lien",
-      "price_type": "free",
-      "end_time": "12:30",
-      "end_date": "2026-12-12",
+      "price_amount": "25 €",
+      "price_type": "amount",
+      "end_time": "16:00",
+      "end_date": "2027-01-09",
       "organized_by": "entre_elles",
-      "title": "Atelier : Viens préparer ta communication pour 2027 !",
-      "link": "https://calendly.com/lentre-elles/viens-preparer-ta-communication-pour-2027",
+      "title": "Atelier Action Board : crée ton tableau des rêves 2027 ✨",
+      "link": "https://planify.coleengroup.fr/atelier-vision-board-cree-ton-tableau-des-reves-2027",
       "categories": [
-        "communication",
-        "création-de-contenu",
-        "marketing"
+        "developpement-personnel",
+        "créativité"
       ],
-      "description": "Tu as créé une activité qui te passionne. Tu y as investi du temps, de l'énergie et de l'argent… Mais les clientes ne sont toujours pas au rendez-vous et ton chiffre d'affaires peine à décoller ?\nEt si le problème n'était ni toi, ni tes prestations, ni tes tarifs, ni la conjoncture ?\nEt si personne ne t'avait simplement appris à construire une véritable stratégie de communication pour attirer des clientes et développer ton entreprise ?",
+      "description": "Et si 2027 commençait par une intention claire ? Janvier, c'est le moment idéal pour faire le point sur ce que tu veux vraiment. Pendant deux heures, on se retrouve entre femmes entrepreneuses pour mettre en images tes rêves, tes objectifs et l'énergie que tu veux donner à ton année, côté pro comme côté perso.",
       "founders_organizers": [
-        "Bizz de Femmes"
+        "Coleen Group"
       ]
     },
     {
@@ -27,61 +27,116 @@
       ],
       "funding_available": false,
       "start_time": "18:30",
-      "start_date": "2026-12-15",
-      "reservation_type": "lien",
+      "start_date": "2027-01-12",
+      "reservation_type": "a_venir",
       "price_type": "free",
       "end_time": "21:00",
-      "end_date": "2026-12-15",
+      "end_date": "2027-01-12",
       "organized_by": "intervenante",
-      "title": "Conférence : Les schémas répétitifs, ce que les familles transmettent sans le dire",
-      "link": "https://calendly.com/kbformationscontact/conference-les-schemas-repetitifs?month=2026-12",
+      "title": "Conférence : Et si le syndrome du Sauveur était un héritage transgénérationnel ?",
       "categories": [
-        "conférence",
-        "developpement-personnel",
-        "famille"
+        "developpement-personnel"
       ],
-      "description": "Pourquoi retrouve-t-on parfois les mêmes scénarios dans l'amour, l'argent ou le travail, de génération en génération ? Et si certains de ces schémas répétitifs devaient quelque chose à ce qui n'a jamais été dit ?"
+      "description": "Aider les autres, oui. S'oublier, non. Comprendre le syndrome du sauveur : ce mécanisme qui pousse à aider au point de s'oublier, et la façon dont l'histoire familiale peut y contribuer, sans que nous le sachions."
+    },
+    {
+      "funding_available": false,
+      "start_time": "10:00",
+      "start_date": "2027-01-16",
+      "reservation_type": "lien",
+      "price_type": "free",
+      "end_time": "12:30",
+      "end_date": "2027-01-16",
+      "organized_by": "entre_elles",
+      "title": "Atelier : Bien utiliser les réseaux sociaux en 2027 🚀",
+      "link": "https://calendly.com/lentre-elles/bien-utiliser-les-reseaux-sociaux",
+      "categories": [
+        "atelier",
+        "communication",
+        "marketing"
+      ],
+      "description": "Pour les femmes entrepreneures de l’aire toulonnaise qui savent que les réseaux sociaux peuvent les aider à développer leur activité, mais qui ne savent pas où publier, quoi partager, ni comment les utiliser pour attirer des clients et convertir sans perdre leur temps et leur énergie.",
+      "founders_organizers": [
+        "Bizz de Femmes"
+      ]
+    },
+    {
+      "funding_available": false,
+      "start_time": "09:00",
+      "start_date": "2027-01-23",
+      "reservation_type": "a_venir",
+      "price_type": "free",
+      "end_time": "18:00",
+      "end_date": "2027-01-23",
+      "organized_by": "entre_elles",
+      "title": "Déclic pro : 30 minutes pour faire le point sur ta situation professionnelle ",
+      "categories": [
+        "carrière",
+        "reconversion-professionnelle"
+      ],
+      "description": "Un premier temps d’échange pour prendre du recul sur ta situation, mettre des mots sur tes questionnements et faire émerger de premières pistes concrètes.\nUn moment rien que pour toi, pour poser tes questions, parler librement de ta situation professionnelle et repartir avec de nouvelles pistes de réflexion.",
+      "founders_organizers": [
+        "Coleen Group"
+      ]
     },
     {
       "organizers": [
-        "albert"
+        "bentaouza"
       ],
       "funding_available": false,
-      "start_time": "14:00",
-      "start_date": "2026-12-16",
-      "reservation_type": "lien",
-      "price_amount": "12 €",
+      "start_time": "09:00",
+      "start_date": "2027-01-23",
+      "reservation_type": "a_venir",
+      "price_amount": "90 €",
       "price_type": "amount",
-      "end_time": "15:30",
-      "end_date": "2026-12-16",
+      "end_time": "18:00",
+      "end_date": "2027-01-23",
       "organized_by": "intervenante",
-      "title": "Atelier créatif \"Ma déco de Noël personnalisée\" 4-12 ans",
-      "link": "https://calendly.com/luminame83/atelier-creatif-mon-chalet-de-noel-personnali-clone",
+      "title": "Stage : les transmissions transgénérationnelles",
       "categories": [
-        "atelier",
-        "famille"
+        "developpement-personnel"
       ],
-      "description": "Et si cette année, votre enfant créait lui-même sa décoration de Noël ?"
+      "description": "Ce qui m'appartient, ce que je choisis de garder. Et si certains scénarios qui reviennent dans votre vie ne vous appartenaient pas entièrement ?  Une journée en petit groupe pour regarder votre histoire familiale avec curiosité et bienveillance : repérer ce qui se transmet d'une génération à l'autre, souvent sans que l'on s'en rende compte, et choisir ce que vous gardez."
     },
     {
       "organizers": [
         "aillaud"
       ],
       "funding_available": false,
-      "start_time": "9:00",
-      "start_date": "2026-12-19",
+      "start_time": "09:00",
+      "start_date": "2027-01-28",
+      "reservation_type": "a_venir",
+      "price_type": "free",
+      "end_time": "18:00",
+      "end_date": "2027-01-29",
+      "organized_by": "intervenante",
+      "title": "Boost ton image professionnelle 📸",
+      "categories": [
+        "communication",
+        "shooting-photo"
+      ],
+      "description": "Valorisez votre image professionnelle et faites rayonner votre personnalité ! C’est la nouvelle année, et c’est le moment idéal pour donner un nouvel élan à votre communication ✨ Anastasia de AIO Studio installe son studio photo chez L'Entre-Elles pour vous offrir l’opportunité de vivre gratuitement une séance photo professionnelle ! (sans obligation d’achat)"
+    },
+    {
+      "funding_available": false,
+      "start_time": "10:00",
+      "start_date": "2027-01-30",
       "reservation_type": "lien",
       "price_type": "free",
       "end_time": "18:00",
-      "end_date": "2026-12-20",
-      "organized_by": "intervenante",
-      "title": "Shooting Photo de Noël en Famille",
-      "link": "https://calendly.com/aiostudiophoto/noel-en-famille-seance-photo-decouverte-ollioules-decembre?month=2026-12&date=2026-12-19",
+      "end_date": "2027-01-30",
+      "organized_by": "entre_elles",
+      "title": "Good Vibe Market 🪬 Le grenier du bien-être et de la créativité",
+      "link": "https://calendly.com/lentre-elles/good-vibe-market",
       "categories": [
-        "création-de-contenu",
-        "famille"
+        "créativité",
+        "developpement-personnel"
       ],
-      "description": "Shooting photo découverte de Noël en famille avec Anastasia, sans obligation d’achat, pour immortaliser de précieux moments de complicité, capturer la magie des fêtes et créer de merveilleux souvenirs à partager et à conserver au fil des années ! 🎄📸"
+      "description": "Et si les trésors qui dorment dans tes placards faisaient le bonheur de quelqu'un d'autre ?\nL'Entre-Elles organise son Good Vibe Market, un vide-grenier dédié au bien-être, au développement personnel, à la spiritualité et aux loisirs créatifs.",
+      "founders_organizers": [
+        "Coleen Group",
+        "Bizz de Femmes"
+      ]
     }
   ]
 }
