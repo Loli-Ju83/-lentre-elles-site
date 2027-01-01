@@ -114,6 +114,27 @@
     },
     {
       "funding_available": false,
+      "start_time": "09:00",
+      "start_date": "2027-01-21",
+      "reservation_type": "lien",
+      "price_amount": "110 €",
+      "price_type": "amount",
+      "end_time": "17:30",
+      "end_date": "2027-01-21",
+      "organized_by": "entre_elles",
+      "title": "Workshop : Réseaux sociaux, optimise tes profils",
+      "link": "https://calendly.com/lentre-elles/workshop-1",
+      "categories": [
+        "communication",
+        "marketing"
+      ],
+      "description": "Mets en place des profils professionnels qui donnent envie de te suivre et de te contacter, sur Instagram, Facebook, LinkedIn, Google Business et ChatGPT entreprise.",
+      "founders_organizers": [
+        "Bizz de Femmes"
+      ]
+    },
+    {
+      "funding_available": false,
       "start_time": "10:00",
       "start_date": "2027-01-22",
       "reservation_contact": "https://calendly.com/lentre-elles/coworking",
