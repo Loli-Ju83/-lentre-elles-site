@@ -2,6 +2,41 @@
   "events": [
     {
       "funding_available": false,
+      "start_time": "10:00",
+      "start_date": "2027-01-04",
+      "reservation_type": "lien",
+      "price_amount": "10 €",
+      "price_type": "amount",
+      "end_time": "18:00",
+      "end_date": "2027-01-04",
+      "organized_by": "entre_elles",
+      "title": "Journée coworking entre femmes entrepreneures",
+      "link": "https://calendly.com/lentre-elles/coworking",
+      "categories": [
+        "coworking"
+      ],
+      "description": "Viens avancer sur tes projets aux côtés d'autres femmes entrepreneures, partager tes idées, échanger et créer de nouvelles connexions. Chacune travaille sur son activité, à son rythme, dans un espace bienveillant et propice à la productivité.",
+      "founders_organizers": null
+    },
+    {
+      "funding_available": false,
+      "start_time": "10:00",
+      "start_date": "2027-01-07",
+      "reservation_type": "lien",
+      "price_amount": "10 €",
+      "price_type": "amount",
+      "end_time": "18:00",
+      "end_date": "2027-01-07",
+      "organized_by": "entre_elles",
+      "title": "Journée coworking entre femmes entrepreneures",
+      "link": "https://calendly.com/lentre-elles/coworking",
+      "categories": [
+        "coworking"
+      ],
+      "description": "Viens avancer sur tes projets aux côtés d'autres femmes entrepreneures, partager tes idées, échanger et créer de nouvelles connexions. Chacune travaille sur son activité, à son rythme, dans un espace bienveillant et propice à la productivité."
+    },
+    {
+      "funding_available": false,
       "start_time": "14:00",
       "start_date": "2027-01-09",
       "reservation_type": "lien",
@@ -42,6 +77,23 @@
     {
       "funding_available": false,
       "start_time": "10:00",
+      "start_date": "2027-01-15",
+      "reservation_type": "lien",
+      "price_amount": "10 €",
+      "price_type": "amount",
+      "end_time": "18:00",
+      "end_date": "2027-01-15",
+      "organized_by": "entre_elles",
+      "title": "Journée coworking entre femmes entrepreneures",
+      "link": "https://calendly.com/lentre-elles/coworking",
+      "categories": [
+        "coworking"
+      ],
+      "description": "Viens avancer sur tes projets aux côtés d'autres femmes entrepreneures, partager tes idées, échanger et créer de nouvelles connexions. Chacune travaille sur son activité, à son rythme, dans un espace bienveillant et propice à la productivité."
+    },
+    {
+      "funding_available": false,
+      "start_time": "10:00",
       "start_date": "2027-01-16",
       "reservation_type": "lien",
       "price_type": "free",
@@ -59,6 +111,23 @@
       "founders_organizers": [
         "Bizz de Femmes"
       ]
+    },
+    {
+      "funding_available": false,
+      "start_time": "10:00",
+      "start_date": "2027-01-22",
+      "reservation_contact": "https://calendly.com/lentre-elles/coworking",
+      "reservation_type": "lien",
+      "price_amount": "10 €",
+      "price_type": "amount",
+      "end_time": "18:00",
+      "end_date": "2027-01-22",
+      "organized_by": "entre_elles",
+      "title": "Journée coworking entre femmes entrepreneures",
+      "categories": [
+        "coworking"
+      ],
+      "description": "Viens avancer sur tes projets aux côtés d'autres femmes entrepreneures, partager tes idées, échanger et créer de nouvelles connexions. Chacune travaille sur son activité, à son rythme, dans un espace bienveillant et propice à la productivité."
     },
     {
       "funding_available": false,
@@ -97,6 +166,23 @@
         "developpement-personnel"
       ],
       "description": "Ce qui m'appartient, ce que je choisis de garder. Et si certains scénarios qui reviennent dans votre vie ne vous appartenaient pas entièrement ?  Une journée en petit groupe pour regarder votre histoire familiale avec curiosité et bienveillance : repérer ce qui se transmet d'une génération à l'autre, souvent sans que l'on s'en rende compte, et choisir ce que vous gardez."
+    },
+    {
+      "funding_available": false,
+      "start_time": "10:00",
+      "start_date": "2027-01-25",
+      "reservation_type": "lien",
+      "price_amount": "10 €",
+      "price_type": "amount",
+      "end_time": "18:00",
+      "end_date": "2027-01-25",
+      "organized_by": "entre_elles",
+      "title": "Journée coworking entre femmes entrepreneures",
+      "link": "https://calendly.com/lentre-elles/coworking",
+      "categories": [
+        "coworking"
+      ],
+      "description": "Viens avancer sur tes projets aux côtés d'autres femmes entrepreneures, partager tes idées, échanger et créer de nouvelles connexions. Chacune travaille sur son activité, à son rythme, dans un espace bienveillant et propice à la productivité."
     },
     {
       "organizers": [
